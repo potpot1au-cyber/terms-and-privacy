@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy</title>
-<meta name="description" content="Privacy Policy">
+<title>Privacy Policy | Veyro</title>
+<meta name="description" content="How Veyro, the Discord bot, collects, uses, stores and protects information.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,118 +15,176 @@
 
   <header class="doc-header">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: <strong>[Month Day, Year]</strong></p>
+    <p class="updated">Last updated: <strong>December 18, 2026</strong></p>
   </header>
 
   <main class="doc" role="main">
 
-    <p class="placeholder-note">
-      This is placeholder content. Replace every section below with your
-      actual privacy practices before publishing.
-    </p>
-
     <section>
       <h2>1. Introduction</h2>
       <p>
-        This Privacy Policy explains how [Your Company Name] ("we," "us," or
-        "our") collects, uses, discloses, and safeguards your information
-        when you use our website, application, or services (collectively,
-        the "Service"). Please read this policy carefully. By using the
-        Service, you agree to the practices described here.
+        Veyro (&ldquo;Veyro,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;)
+        is a Discord bot that provides moderation, server security, server
+        management and AI chat features, together with a web dashboard for
+        server administrators. This Privacy Policy explains what information
+        Veyro handles, why, and the choices you have. By adding Veyro to a
+        server, using its commands, chatting with it, or signing in to the
+        dashboard, you agree to the practices described here.
       </p>
     </section>
 
     <section>
-      <h2>2. Information We Collect</h2>
-      <p>We may collect the following types of information:</p>
+      <h2>2. Information We Handle</h2>
+      <p>What Veyro handles depends on which features are turned on in a server.</p>
       <ul>
-        <li><strong>Account Information:</strong> such as your name, email address, and username when you register.</li>
-        <li><strong>Usage Data:</strong> information about how you interact with the Service, including log data and device information.</li>
-        <li><strong>Communications:</strong> messages you send us, such as support requests or feedback.</li>
-        <li><strong>Cookies &amp; Tracking:</strong> data collected through cookies or similar technologies to improve your experience.</li>
+        <li><strong>Discord identifiers:</strong> user IDs, server (guild) IDs, channel IDs and role IDs, used to apply settings and features to the right place and person.</li>
+        <li><strong>Server settings:</strong> the configuration an administrator sets through commands or the dashboard, such as log channels, security thresholds, backup schedules, AI settings and feature toggles.</li>
+        <li><strong>Moderation records:</strong> when a moderator issues a warning, we store the member&rsquo;s ID, the moderator&rsquo;s ID, the reason and the time.</li>
+        <li><strong>Message content:</strong> Veyro receives messages in servers it is in so it can detect spam and mention abuse, respond to AI chat triggers, and write message edit and delete logs when an administrator enables them. Message content is not stored in a general archive. See sections 3 and 4 for what is kept.</li>
+        <li><strong>AI chat data:</strong> if an administrator enables AI chat, the messages a member sends to the AI and the AI&rsquo;s replies are stored as a short rolling conversation history for that member in that server. The AI may also remember a name a member tells it (for example &ldquo;call me &hellip;&rdquo;) and notes an administrator adds, as long-term memory for that member in that server. Administrators can also save a private &ldquo;relationship note&rdquo; about a specific member to shape how the AI talks to them.</li>
+        <li><strong>Feature data:</strong> if a server uses other Veyro features such as leveling, economy, tickets, verification, reaction roles, welcome messages or AFK status, Veyro stores the data those features need to work, such as XP and levels, virtual currency balances, and role or ticket settings.</li>
+        <li><strong>Server structure backups:</strong> if enabled, Veyro creates backups of a server&rsquo;s roles, categories, channels and permission overwrites. These backups do not include messages, attachments, member data, member role assignments, integrations or webhooks.</li>
+        <li><strong>Dashboard sign-in data:</strong> when you sign in to the dashboard with Discord, we receive basic Discord account details and the list of servers you can manage so we can show you the right servers. We use a session cookie to keep you signed in.</li>
+        <li><strong>Technical logs:</strong> our hosting environment and the bot keep operational logs, such as errors and request information, to keep the service running and fix problems.</li>
       </ul>
     </section>
 
     <section>
-      <h2>3. How We Use Your Information</h2>
-      <p>We may use the information we collect to:</p>
+      <h2>3. How We Use Information</h2>
       <ul>
-        <li>Provide, operate, and maintain the Service.</li>
-        <li>Improve, personalize, and expand the Service.</li>
-        <li>Communicate with you, including for customer support and updates.</li>
-        <li>Monitor and analyze usage trends to improve user experience.</li>
-        <li>Detect, prevent, and address technical issues or fraudulent activity.</li>
+        <li>Provide and operate Veyro&rsquo;s commands, security tools, logging, backups and dashboard.</li>
+        <li>Detect spam, mention spam and other abuse, and take the automatic actions a server has configured, such as temporary timeouts.</li>
+        <li>Generate AI chat replies, including remembering recent conversation so replies stay consistent.</li>
+        <li>Show server administrators the settings and records for their own servers.</li>
+        <li>Fix errors, prevent misuse and improve the service.</li>
+      </ul>
+      <p>We do not use your information for advertising, and we do not sell it.</p>
+    </section>
+
+    <section>
+      <h2>4. Message Logs and Short-Term Handling</h2>
+      <p>
+        Spam and mention tracking uses short-lived counters held in memory
+        only, and idle entries are cleared automatically after about an
+        hour. Veyro keeps a small in-memory cache of recent messages (up to
+        a few hundred across all servers) so it can show the original text
+        when a message is edited or deleted. If a server administrator has
+        set a log channel, Veyro posts those edit and delete events, along
+        with moderation, member, role, channel, security and backup events,
+        into that channel in the server. Those logs are then governed by the
+        server&rsquo;s own rules and Discord&rsquo;s policies, and are visible
+        to whoever the server lets see that channel.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. AI Chat and Third-Party Processing</h2>
+      <p>
+        AI chat is off by default. It only works in a server where an
+        administrator has turned it on. Even then, Veyro only replies when it
+        is mentioned, replied to, called by its name or a custom trigger
+        word, or when a message is sent in a channel an administrator has
+        set to &ldquo;always-on.&rdquo; In an always-on channel, every message in
+        that channel is treated as a request to the AI.
+      </p>
+      <p>
+        To produce a reply, Veyro sends the member&rsquo;s message, their
+        recent conversation history, the server&rsquo;s AI personality
+        settings, and information that identifies the speaker (Discord
+        display name, username and user ID), plus any long-term memory or
+        relationship note saved for them, to <strong>Groq</strong>, our AI
+        provider. Groq processes that data under its own terms and privacy
+        policy. The AI cannot see a channel&rsquo;s full message history and
+        cannot take Discord actions such as banning, kicking or changing
+        roles. Please do not share passwords, financial details, government
+        IDs or other sensitive personal information with the AI.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Who We Share Information With</h2>
+      <p>We do not sell your personal information. We share information only in these ways:</p>
+      <ul>
+        <li><strong>Discord</strong>, which Veyro runs on and which delivers messages, commands and sign-in.</li>
+        <li><strong>Groq</strong>, to generate AI chat replies, as described above.</li>
+        <li><strong>Render</strong>, our hosting provider, which runs the bot and dashboard and stores its database.</li>
+        <li><strong>Server administrators</strong>, who can view and manage Veyro&rsquo;s settings and records for their server, including warnings, AI memory entries and logs.</li>
+        <li><strong>When required</strong> by law, or to protect the safety, rights or property of Veyro, our users or others.</li>
       </ul>
     </section>
 
     <section>
-      <h2>4. Sharing Your Information</h2>
+      <h2>7. Fictional Commands</h2>
       <p>
-        We do not sell your personal information. We may share information
-        with trusted third-party service providers who assist us in
-        operating the Service, as required by law, or to protect our
-        rights, property, or safety and that of our users.
+        Some commands are for fun. For example, the address command shows
+        randomly generated, fictional details such as an address, device and
+        WiFi name. It does not look up, collect or reveal any real information
+        about a person.
       </p>
     </section>
 
     <section>
-      <h2>5. Data Retention</h2>
+      <h2>8. Data Retention</h2>
+      <ul>
+        <li><strong>AI conversation history:</strong> kept as a rolling window per member per server (ten exchanges by default, configurable by the administrator), with older messages removed automatically.</li>
+        <li><strong>AI long-term memory and relationship notes:</strong> kept until they are deleted by an administrator through the dashboard, or until a member&rsquo;s AI memory is reset, which clears both the recent history and the long-term memory for that member.</li>
+        <li><strong>Warnings, settings and feature data:</strong> kept until removed by server staff or deleted at your request, or while the bot remains useful to the server.</li>
+        <li><strong>Backups:</strong> posted as files to the backup channel the administrator chose, and kept there under that server&rsquo;s control.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>9. Data Security</h2>
       <p>
-        We retain your information for as long as necessary to fulfill the
-        purposes outlined in this Privacy Policy, unless a longer retention
-        period is required or permitted by law.
+        We keep bot tokens, API keys and session secrets in protected
+        environment settings rather than in the code, and the dashboard
+        requires Discord sign-in. No method of transmission or storage is
+        completely secure, so we cannot guarantee absolute security.
       </p>
     </section>
 
     <section>
-      <h2>6. Data Security</h2>
+      <h2>10. Your Rights and Choices</h2>
+      <ul>
+        <li>Server administrators can turn AI chat and other features on or off at any time using the dashboard or commands, and can clear a member&rsquo;s AI memory.</li>
+        <li>You can stop AI chat from storing your conversation by not messaging it, and you can ask an administrator to reset your AI memory.</li>
+        <li>You can ask us to tell you what we store about you, to correct it, or to delete it, by contacting us as described in section 13. We may need to confirm who you are first.</li>
+        <li>Removing Veyro from a server stops it receiving new messages from that server.</li>
+      </ul>
+      <p>Depending on where you live, you may have additional rights under local privacy law.</p>
+    </section>
+
+    <section>
+      <h2>11. Children&rsquo;s Privacy</h2>
       <p>
-        We implement reasonable technical and organizational measures to
-        protect your information. However, no method of transmission or
-        storage is completely secure, and we cannot guarantee absolute
-        security.
+        Veyro is not directed to children. Discord requires users to be at
+        least 13 years old, or older where local law says so, and Veyro may
+        not be used by anyone below that age. We do not knowingly collect
+        personal information from children under that age. If you believe a
+        child has provided us with personal information, please contact us
+        so we can delete it.
       </p>
     </section>
 
     <section>
-      <h2>7. Your Rights and Choices</h2>
+      <h2>12. Changes to This Policy</h2>
       <p>
-        Depending on your location, you may have rights regarding your
-        personal data, including the right to access, correct, delete, or
-        restrict the use of your information. To exercise these rights,
-        please contact us using the information below.
+        We may update this Privacy Policy from time to time. We will post the
+        new version on this page and update the &ldquo;Last updated&rdquo; date.
+        Continuing to use Veyro after a change means you accept the updated
+        policy.
       </p>
     </section>
 
     <section>
-      <h2>8. Children's Privacy</h2>
+      <h2>13. Contact Us</h2>
       <p>
-        Our Service is not directed to children under the age of [13/16, as
-        applicable]. We do not knowingly collect personal information from
-        children. If you believe a child has provided us with personal
-        information, please contact us so we can take appropriate action.
-      </p>
-    </section>
-
-    <section>
-      <h2>9. Changes to This Policy</h2>
-      <p>
-        We may update this Privacy Policy from time to time. We will notify
-        you of any material changes by posting the new policy on this page
-        and updating the "Last updated" date above.
-      </p>
-    </section>
-
-    <section>
-      <h2>10. Contact Us</h2>
-      <p>
-        If you have any questions about this Privacy Policy, please contact
-        us at:
+        For privacy questions or requests, contact the Veyro owner on Discord:
       </p>
       <p class="contact-block">
-        [Your Company Name]<br>
-        Email: <a href="mailto:privacy@example.com">privacy@example.com</a><br>
-        Address: [Your Company Address]
+        Veyro<br>
+        Discord: <strong>ez_k2d</strong><br>
+        Dashboard: <a href="https://veyro-ulus.onrender.com/dashboard">veyro-ulus.onrender.com/dashboard</a>
       </p>
     </section>
 
@@ -135,7 +193,7 @@
   <a class="back-link bottom" href="index.html">&larr; Back to Home</a>
 
   <footer class="footer">
-    <p>&copy; <span id="year"></span> Your Company Name. All rights reserved.</p>
+    <p>&copy; <span id="year"></span> Veyro. All rights reserved.</p>
   </footer>
 
 </div>
